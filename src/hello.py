@@ -1,1 +1,1 @@
-print("Hello! Ce faci mai buric !")
+print("Hello World!")
